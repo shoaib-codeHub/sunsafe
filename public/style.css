@@ -1,0 +1,374 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+nav {
+    background-color: rgba(233, 161, 26, 0.898);
+}
+
+ul {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li a:hover {
+    color: antiquewhite;
+    transition: 0.4s ease all;
+}
+
+#hero-section {
+    width: 80%;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 50px 30px;
+
+    background: linear-gradient(135deg, #fff6e9, #ffe0b3);
+    border-radius: 24px;
+    text-align: center;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(233, 161, 26, 0.2);
+}
+
+#hero-section p {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #333;
+}
+
+#hero-section span {
+    display: block;
+    margin-top: 10px;
+    color: rgba(233, 171, 26, 0.9);
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+/* 🔥 Responsive Design */
+@media (max-width: 768px) {
+    #hero-section {
+        width: 90%;
+        padding: 40px 20px;
+    }
+
+    #hero-section p {
+        font-size: 1.5rem;
+    }
+
+    #hero-section span {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #hero-section {
+        padding: 30px 15px;
+    }
+
+    #hero-section p {
+        font-size: 1.2rem;
+    }
+
+    #hero-section span {
+        font-size: 1rem;
+    }
+}
+
+#form {
+    width: 80%;
+    max-width: 420px;
+    margin: 50px auto;
+    padding: 25px 30px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #fff;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+form input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #FFCE99;
+    box-shadow: 0 0 0 3px rgba(255, 206, 153, 0.4);
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: rgba(233, 161, 26, 0.898);
+    color: #333;
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+form button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+
+
+/* Container spacing */
+.container {
+    width: 80%;
+    max-width: 600px;
+    margin: 40px auto 80px auto;
+}
+
+/* Base UV Card */
+.uv-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover effect */
+.uv-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* Glow Accent Top Bar */
+.uv-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #FFCE99, #ff9f43);
+}
+
+/* UV Number Big Display */
+.display-1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+/* Location title */
+.uv-card h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Details section */
+.details {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.details p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Advice section */
+.advice {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 16px;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Make content stack nicely */
+.advice p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Improve image spacing */
+.advice img {
+    height: 90px;
+    margin-bottom: 5px;
+}
+
+/* Make strong heading stand out */
+.advice strong {
+    font-size: 1.05rem;
+}
+
+
+/* LOW UV */
+.low {
+    border-left: 6px solid #2ecc71;
+}
+
+.low .display-1 {
+    color: #2ecc71;
+}
+
+.low .advice {
+    background-color: #eafaf1;
+    color: #1e8449;
+}
+
+/* MODERATE UV */
+.moderate {
+    border-left: 6px solid #f39c12;
+}
+
+.moderate .display-1 {
+    color: #f39c12;
+}
+
+.moderate .advice {
+    background-color: #fef5e7;
+    color: #af601a;
+}
+
+/* HIGH UV */
+.high {
+    border-left: 6px solid #e74c3c;
+}
+
+.high .display-1 {
+    color: #e74c3c;
+}
+
+.high .advice {
+    background-color: #fdecea;
+    color: #922b21;
+}
+
+/* ========================= */
+/* 🌞 ABOUT PAGE STYLING */
+/* ========================= */
+
+.about-container {
+    width: 80%;
+    max-width: 850px;
+    margin: 60px auto 100px auto;
+    padding: 40px 35px;
+
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Scoped heading only for about page */
+.about-container h1 {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.about-container .tagline {
+    text-align: center;
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Info Cards */
+.about-container .card {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 18px;
+    border-left: 6px solid rgba(233, 161, 26, 0.898);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-container .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.about-container .card h2 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: rgba(233, 161, 26, 0.898);
+}
+
+.about-container .card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Bottom highlight section */
+.about-container .highlight {
+    margin-top: 40px;
+    padding: 18px;
+    text-align: center;
+    background: linear-gradient(90deg, #FFCE99, #ff9f43);
+    border-radius: 14px;
+    font-weight: 600;
+    color: #333;
+    font-size: 1.05rem;
+}

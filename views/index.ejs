@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sunSafe | UV-Protector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <%- include('partials/header') %>
+    </header>
+
+    <main>
+        <div id="hero-section">
+            <p>Is today safe for the sun?<span> Let’s find out 😜</span></p>
+        </div>
+
+        <div id="form">
+            <form action="/uv" method="POST">
+                <label for="location">City</label>
+                <input type="text" name="location" placeholder="Enter your city or location" required />
+                <button type="submit">Get UV Report</button>
+            </form>
+        </div>
+
+        <!-- UV Info -->
+        <div class="container">
+            <% if (locals.uvValue) { %>
+                <div class="uv-card <%= uvStatus %>">
+                    <h2>UV Index in <%= location %>
+                    </h2>
+                    <p class="display-1">
+                        <%= uvValue %>
+                    </p>
+
+                    <div class="details">
+                        <p><strong>Peak UV Today:</strong>
+                            <%= maxUV %>
+                        </p>
+                        <p><strong>Sunset:</strong>
+                            <%= sunset %>
+                        </p>
+                    </div>
+
+                    <div class="advice">
+                        <% if (uvValue <=2) { %>
+                            <p>
+                                <img src="images/low.png" height="100px" alt="low light sun">
+                                🌿 <strong>Low UV Risk</strong><br>
+                                Great day to be outside! Minimal protection needed,
+                                but sunglasses can still keep your eyes comfortable.
+                            </p>
+
+                            <% } else if (uvValue <=5) { %>
+                                <p>
+                                    <img src="images/medium.png" height="100px" alt="medium light sun">
+                                    🧢 <strong>Moderate UV Risk</strong><br>
+                                    Stay protected — wear sunscreen (SPF 30+), sunglasses,
+                                    and consider a hat if you're out for long.
+                                </p>
+
+                                <% } else { %>
+                                    <p>
+                                        <img src="images/high.png" height="100px" alt="high light sun">
+                                        🔥 <strong>High UV Risk</strong><br>
+                                        Protect your skin! Apply SPF 30+ sunscreen,
+                                        seek shade during peak hours, and limit direct sun exposure.
+                                    </p>
+                                    <% } %>
+                    </div>
+
+                </div>
+                <% } %>
+
+                    <% if (locals.error) { %>
+                        <p style="color: red;">
+                            <%= error %>
+                        </p>
+                        <% } %>
+        </div>
+    </main>
+
+    <footer>
+        <%- include('partials/footer') %>
+    </footer>
+</body>
+
+</html>
